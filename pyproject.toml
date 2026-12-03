@@ -29,7 +29,9 @@ classifiers = [
 opsaudit = "opsaudit.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/opsaudit/opsaudit"
+Homepage = "https://github.com/CrackedV101/opsaudit"
+Repository = "https://github.com/CrackedV101/opsaudit"
+Issues = "https://github.com/CrackedV101/opsaudit/issues"
 
 [tool.setuptools.packages.find]
 where = ["src"]

@@ -27,7 +27,7 @@ that actually page someone at 3am.
 ## Install
 
 ```console
-git clone https://github.com/<your-user>/opsaudit.git
+git clone https://github.com/CrackedV101/opsaudit.git
 cd opsaudit
 python -m pip install -e .
 ```
