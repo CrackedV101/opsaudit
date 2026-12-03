@@ -1,0 +1,31 @@
+{
+  "thresholds": {
+    "disk_free_pct_warn": 15,
+    "disk_free_pct_critical": 5,
+    "uptime_hours_warn": 720,
+    "max_local_admins": 3,
+    "signature_age_days_warn": 3
+  },
+  "required_services": {
+    "windows": [
+      "WinDefend",
+      "wuauserv",
+      "EventLog",
+      "LanmanServer"
+    ],
+    "linux": [
+      "sshd"
+    ],
+    "darwin": []
+  },
+  "rules": {
+    "UPTIME_EXCESSIVE": {
+      "severity": "medium"
+    }
+  },
+  "fail_on": "high",
+  "report": {
+    "title": "Endpoint compliance summary",
+    "organisation": ""
+  }
+}
